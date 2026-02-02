@@ -1,0 +1,8 @@
+{
+  "Comment1": "Lose durability when stone harvesting",
+  "ChiselDurability": true,
+  "Comment2": "Only lose durability once per finished block",
+  "PerBlockDamage": false,
+  "Comment3": "Shake effect strength",
+  "ShakeStrength": 0.2
+}

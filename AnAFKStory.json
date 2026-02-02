@@ -1,0 +1,6 @@
+{
+  "MaxTimeOut": 120,
+  "SendMessageTo": "self",
+  "AfkMessageChatType": 2,
+  "EnableAfkCommand": true
+}

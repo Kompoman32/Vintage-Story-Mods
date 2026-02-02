@@ -1,0 +1,13 @@
+{
+  "SpeedModifiersComment": "List of Walk cycles. Values represents a percentage of full speed (e.g., 0.75 for 75% speed) You may add any and as many values as you please, the mod will cycle through them.",
+  "SpeedModifiers": [
+    1,
+    0.75,
+    0.5,
+    0.25
+  ],
+  "StartingSpeedLevelComment": "This sets the default speed the player will start when entering a world. The first value of the above list starts on 0 and it counts up as the list goes down, for example the fourth value in that list is 3. So in that case if you want to set the fourth value of the above list to be the speed you have when entering a world , you set the below variable to 3.",
+  "StartingSpeedLevel": 0,
+  "ResetToStartOnSprint": true,
+  "ShowSpeedCycleMessage": true
+}

@@ -1,0 +1,754 @@
+{
+  "barkbeetle": {
+    "ModId": "barkbeetle",
+    "ModName": "Salty´s Bark Beetle",
+    "LastKnownVersion": "1.0.4",
+    "LastKnownReleaseId": 23857,
+    "LastKnownReleaseDate": "2025-08-30 02:25:27",
+    "LastChecked": "2026-01-23T09:28:16.4564409Z"
+  },
+  "bettertranslations": {
+    "ModId": "bettertranslations",
+    "ModName": "BetterTranslations",
+    "LastKnownVersion": "0.0.36",
+    "LastKnownReleaseId": 32397,
+    "LastKnownReleaseDate": "2026-01-11 18:08:02",
+    "LastChecked": "2026-01-23T09:28:16.6151278Z"
+  },
+  "catchledge": {
+    "ModId": "catchledge",
+    "ModName": "Salty´s Movement: Catch Ledge",
+    "LastKnownVersion": "0.7.0",
+    "LastKnownReleaseId": 30858,
+    "LastKnownReleaseDate": "2025-12-15 18:43:21",
+    "LastChecked": "2026-01-23T09:29:57.0178972Z"
+  },
+  "cavepainting": {
+    "ModId": "cavepainting",
+    "ModName": "Salty´s Cave Painting",
+    "LastKnownVersion": "0.1.3",
+    "LastKnownReleaseId": 32938,
+    "LastKnownReleaseDate": "2026-01-20 20:24:53",
+    "LastChecked": "2026-01-21T00:07:57.0561012Z"
+  },
+  "chargedjump": {
+    "ModId": "chargedjump",
+    "ModName": "Salty´s Movement: Charged Jump",
+    "LastKnownVersion": "1.2.2",
+    "LastKnownReleaseId": 27695,
+    "LastKnownReleaseDate": "2025-10-19 19:37:32",
+    "LastChecked": "2026-01-21T00:09:37.2915041Z"
+  },
+  "cbr": {
+    "ModId": "cbr",
+    "ModName": "Chiseled Block Retention",
+    "LastKnownVersion": "2.0.1",
+    "LastKnownReleaseId": 30996,
+    "LastKnownReleaseDate": "2025-12-18 21:39:27",
+    "LastChecked": "2026-01-23T09:33:17.5400586Z"
+  },
+  "clicktopick": {
+    "ModId": "clicktopick",
+    "ModName": "Salty´s Click To Pick",
+    "LastKnownVersion": "2.1.3",
+    "LastKnownReleaseId": 30059,
+    "LastKnownReleaseDate": "2025-11-29 14:35:17",
+    "LastChecked": "2026-01-23T09:34:57.7785209Z"
+  },
+  "coldstorage": {
+    "ModId": "coldstorage",
+    "ModName": "Cold Storage",
+    "LastKnownVersion": "2.0.0",
+    "LastKnownReleaseId": 27810,
+    "LastKnownReleaseDate": "2025-10-21 02:24:39",
+    "LastChecked": "2026-01-23T09:34:57.8536905Z"
+  },
+  "darkvision": {
+    "ModId": "darkvision",
+    "ModName": "Dark Vision",
+    "LastKnownVersion": "1.2.0-dev.1",
+    "LastKnownReleaseId": 33023,
+    "LastKnownReleaseDate": "2026-01-22 03:12:22",
+    "LastChecked": "2026-01-23T09:36:38.1241643Z"
+  },
+  "dodgemaster": {
+    "ModId": "dodgemaster",
+    "ModName": "Salty´s Movement: Dodge Master",
+    "LastKnownVersion": "1.2.3",
+    "LastKnownReleaseId": 23853,
+    "LastKnownReleaseDate": "2025-08-30 02:20:26",
+    "LastChecked": "2026-01-21T00:12:57.9636223Z"
+  },
+  "firestarters": {
+    "ModId": "firestarters",
+    "ModName": "Salty´s Firestarters",
+    "LastKnownVersion": "1.4.5",
+    "LastKnownReleaseId": 23866,
+    "LastKnownReleaseDate": "2025-08-30 02:54:29",
+    "LastChecked": "2026-01-21T00:14:38.273107Z"
+  },
+  "meiolaniidae": {
+    "ModId": "meiolaniidae",
+    "ModName": "Fauna of the Stone Age: Meiolaniidae",
+    "LastKnownVersion": "0.1.10",
+    "LastKnownReleaseId": 32123,
+    "LastKnownReleaseDate": "2026-01-07 00:07:58",
+    "LastChecked": "2026-01-23T09:39:58.717025Z"
+  },
+  "freelook": {
+    "ModId": "freelook",
+    "ModName": "Salty's Free Look",
+    "LastKnownVersion": "1.0.4",
+    "LastKnownReleaseId": 29607,
+    "LastKnownReleaseDate": "2025-11-21 03:46:21",
+    "LastChecked": "2026-01-23T09:39:58.7876895Z"
+  },
+  "froghats": {
+    "ModId": "froghats",
+    "ModName": "Frog Hat",
+    "LastKnownVersion": "1.1.1",
+    "LastKnownReleaseId": 24016,
+    "LastKnownReleaseDate": "2025-08-31 09:55:32",
+    "LastChecked": "2026-01-21T00:14:57.9505615Z"
+  },
+  "handtohand": {
+    "ModId": "handtohand",
+    "ModName": "Salty's Hand to Hand",
+    "LastKnownVersion": "1.0.6",
+    "LastKnownReleaseId": 29608,
+    "LastKnownReleaseDate": "2025-11-21 04:02:08",
+    "LastChecked": "2026-01-21T00:16:38.1787915Z"
+  },
+  "immersivelanterns": {
+    "ModId": "immersivelanterns",
+    "ModName": "Salty´s Immersive: Lanterns",
+    "LastKnownVersion": "0.3.2",
+    "LastKnownReleaseId": 32525,
+    "LastKnownReleaseDate": "2026-01-13 20:41:28",
+    "LastChecked": "2026-01-23T09:42:01.0173632Z"
+  },
+  "immersivemining": {
+    "ModId": "immersivemining",
+    "ModName": "Salty & Toast's Immersive: Mining",
+    "LastKnownVersion": "0.2.18",
+    "LastKnownReleaseId": 30973,
+    "LastKnownReleaseDate": "2025-12-18 02:13:42",
+    "LastChecked": "2026-01-21T00:18:18.5445843Z"
+  },
+  "kefir": {
+    "ModId": "kefir",
+    "ModName": "Kefir",
+    "LastKnownVersion": "0.0.2",
+    "LastKnownReleaseId": 6106,
+    "LastKnownReleaseDate": "2023-08-01 17:38:54",
+    "LastChecked": "2026-01-23T09:43:41.4500894Z"
+  },
+  "manualdishes": {
+    "ModId": "manualdishes",
+    "ModName": "Salty´s Manual: Dishes",
+    "LastKnownVersion": "0.1.1",
+    "LastKnownReleaseId": 30073,
+    "LastKnownReleaseDate": "2025-11-29 18:45:02",
+    "LastChecked": "2026-01-23T09:45:21.6784727Z"
+  },
+  "manualdough": {
+    "ModId": "manualdough",
+    "ModName": "Salty´s Manual: Dough",
+    "LastKnownVersion": "1.1.7",
+    "LastKnownReleaseId": 29922,
+    "LastKnownReleaseDate": "2025-11-26 20:54:24",
+    "LastChecked": "2026-01-23T09:45:21.7532007Z"
+  },
+  "manualfirestarter": {
+    "ModId": "manualfirestarter",
+    "ModName": "Salty´s Manual: Firestarter",
+    "LastKnownVersion": "0.1.2",
+    "LastKnownReleaseId": 30209,
+    "LastKnownReleaseDate": "2025-12-02 22:32:30",
+    "LastChecked": "2026-01-23T09:45:21.8285053Z"
+  },
+  "manualscraping": {
+    "ModId": "manualscraping",
+    "ModName": "Salty´s Manual: Scraping",
+    "LastKnownVersion": "1.3.0",
+    "LastKnownReleaseId": 23653,
+    "LastKnownReleaseDate": "2025-08-27 22:17:45",
+    "LastChecked": "2026-01-23T09:47:02.0754706Z"
+  },
+  "manualshingle": {
+    "ModId": "manualshingle",
+    "ModName": "Salty´s Manual: Shingles",
+    "LastKnownVersion": "1.0.3",
+    "LastKnownReleaseId": 23870,
+    "LastKnownReleaseDate": "2025-08-30 03:06:23",
+    "LastChecked": "2026-01-23T09:47:02.1526521Z"
+  },
+  "mbr": {
+    "ModId": "mbr",
+    "ModName": "Mechanical Block Retention",
+    "LastKnownVersion": "1.0.0",
+    "LastKnownReleaseId": 21291,
+    "LastKnownReleaseDate": "2025-06-21 19:10:13",
+    "LastChecked": "2026-01-23T09:48:42.391727Z"
+  },
+  "scrollrackable": {
+    "ModId": "scrollrackable",
+    "ModName": "Display Container Versatility",
+    "LastKnownVersion": "1.4.0",
+    "LastKnownReleaseId": 23423,
+    "LastKnownReleaseDate": "2025-08-25 20:28:05",
+    "LastChecked": "2026-01-23T09:55:42.2886828Z"
+  },
+  "sitcomfortably": {
+    "ModId": "sitcomfortably",
+    "ModName": "Sit Comfortably",
+    "LastKnownVersion": "1.0.5",
+    "LastKnownReleaseId": 30871,
+    "LastKnownReleaseDate": "2025-12-16 00:54:32",
+    "LastChecked": "2026-01-21T00:32:20.0991194Z"
+  },
+  "sortablestorage": {
+    "ModId": "sortablestorage",
+    "ModName": "Sortable Storage",
+    "LastKnownVersion": "2.4.4",
+    "LastKnownReleaseId": 30062,
+    "LastKnownReleaseDate": "2025-11-29 16:03:54",
+    "LastChecked": "2026-01-21T00:32:20.2452436Z"
+  },
+  "sprintmomentum": {
+    "ModId": "sprintmomentum",
+    "ModName": "Salty´s Movement: Sprint & Momentum",
+    "LastKnownVersion": "0.2.0",
+    "LastKnownReleaseId": 27456,
+    "LastKnownReleaseDate": "2025-10-16 15:38:47",
+    "LastChecked": "2026-01-23T09:57:22.5848999Z"
+  },
+  "stoneharvesting": {
+    "ModId": "stoneharvesting",
+    "ModName": "Salty´s Stone Harvesting.",
+    "LastKnownVersion": "1.2.1",
+    "LastKnownReleaseId": 29930,
+    "LastKnownReleaseDate": "2025-11-26 22:31:42",
+    "LastChecked": "2026-01-23T09:59:02.821522Z"
+  },
+  "temporalsymphony": {
+    "ModId": "temporalsymphony",
+    "ModName": "Salty & Proto's Temporal Symphony",
+    "LastKnownVersion": "2.2.2",
+    "LastKnownReleaseId": 25695,
+    "LastKnownReleaseDate": "2025-09-22 04:48:16",
+    "LastChecked": "2026-01-23T10:00:43.1268625Z"
+  },
+  "vaultandroll": {
+    "ModId": "vaultandroll",
+    "ModName": "Salty´s Movement: Vault & Roll",
+    "LastKnownVersion": "0.1.1",
+    "LastKnownReleaseId": 24437,
+    "LastKnownReleaseDate": "2025-09-05 15:22:58",
+    "LastChecked": "2026-01-23T10:01:02.7004685Z"
+  },
+  "wildfarmingrevival": {
+    "ModId": "wildfarmingrevival",
+    "ModName": "Wild Farming - Revival",
+    "LastKnownVersion": "1.4.2",
+    "LastKnownReleaseId": 28156,
+    "LastKnownReleaseDate": "2025-10-26 16:36:35",
+    "LastChecked": "2026-01-23T10:02:43.0016735Z"
+  },
+  "anafkstory": {
+    "ModId": "anafkstory",
+    "ModName": "An AFK Story",
+    "LastKnownVersion": "0.9.8-dev.1",
+    "LastKnownReleaseId": 28165,
+    "LastKnownReleaseDate": "2025-10-26 18:05:15",
+    "LastChecked": "2026-01-23T10:06:22.5319902Z"
+  },
+  "apegrapes": {
+    "ModId": "apegrapes",
+    "ModName": "Real Grapes",
+    "LastKnownVersion": "1.3.1",
+    "LastKnownReleaseId": 24736,
+    "LastKnownReleaseDate": "2025-09-09 17:11:53",
+    "LastChecked": "2026-01-23T10:08:02.8393774Z"
+  },
+  "egocaribautomapmarkers": {
+    "ModId": "egocaribautomapmarkers",
+    "ModName": "Auto Map Markers",
+    "LastKnownVersion": "4.0.3",
+    "LastKnownReleaseId": 22438,
+    "LastKnownReleaseDate": "2025-07-31 23:59:55",
+    "LastChecked": "2026-01-23T10:09:43.1549815Z"
+  },
+  "betterentitytooltip": {
+    "ModId": "betterentitytooltip",
+    "ModName": "Better Entity Tooltip",
+    "LastKnownVersion": "1.0.1",
+    "LastKnownReleaseId": 32107,
+    "LastKnownReleaseDate": "2026-01-06 21:43:19",
+    "LastChecked": "2026-01-23T10:10:02.638912Z"
+  },
+  "bettertraders": {
+    "ModId": "bettertraders",
+    "ModName": "BetterTraders",
+    "LastKnownVersion": "0.1.0",
+    "LastKnownReleaseId": 23735,
+    "LastKnownReleaseDate": "2025-08-28 18:32:15",
+    "LastChecked": "2026-01-23T10:13:22.9335867Z"
+  },
+  "billposting": {
+    "ModId": "billposting",
+    "ModName": "Billposting",
+    "LastKnownVersion": "1.1.0",
+    "LastKnownReleaseId": 25770,
+    "LastKnownReleaseDate": "2025-09-23 09:08:45",
+    "LastChecked": "2026-01-23T10:13:23.0041069Z"
+  },
+  "buildingwands": {
+    "ModId": "buildingwands",
+    "ModName": "QP's Building Wands",
+    "LastKnownVersion": "1.0.1",
+    "LastKnownReleaseId": 32081,
+    "LastKnownReleaseDate": "2026-01-06 11:23:35",
+    "LastChecked": "2026-01-23T10:15:22.4902958Z"
+  },
+  "climbmountain": {
+    "ModId": "climbmountain",
+    "ModName": "Salty´s Movement: Climb Mountain",
+    "LastKnownVersion": "0.2.2",
+    "LastKnownReleaseId": 32519,
+    "LastKnownReleaseDate": "2026-01-13 19:24:45",
+    "LastChecked": "2026-01-23T10:20:22.7520008Z"
+  },
+  "commonlib": {
+    "ModId": "commonlib",
+    "ModName": "Common Lib",
+    "LastKnownVersion": "2.8.0",
+    "LastKnownReleaseId": 25021,
+    "LastKnownReleaseDate": "2025-09-13 01:57:06",
+    "LastChecked": "2026-01-23T10:22:03.0585143Z"
+  },
+  "upgradablestorage": {
+    "ModId": "upgradablestorage",
+    "ModName": "Upgradable Storage",
+    "LastKnownVersion": "1.1.6",
+    "LastKnownReleaseId": 31196,
+    "LastKnownReleaseDate": "2025-12-23 16:31:07",
+    "LastChecked": "2026-01-23T10:22:03.1357298Z"
+  },
+  "elkflowercrown": {
+    "ModId": "elkflowercrown",
+    "ModName": "Flower Crowns for Elk",
+    "LastKnownVersion": "1.0.4",
+    "LastKnownReleaseId": 23733,
+    "LastKnownReleaseDate": "2025-08-28 17:55:22",
+    "LastChecked": "2026-01-23T10:24:02.6466469Z"
+  },
+  "farseer": {
+    "ModId": "farseer",
+    "ModName": "Farseer",
+    "LastKnownVersion": "1.3.3",
+    "LastKnownReleaseId": 30786,
+    "LastKnownReleaseDate": "2025-12-14 14:05:16",
+    "LastChecked": "2026-01-23T10:24:02.8023553Z"
+  },
+  "foxsocks": {
+    "ModId": "foxsocks",
+    "ModName": "Fox Socks",
+    "LastKnownVersion": "1.0.0",
+    "LastKnownReleaseId": 32816,
+    "LastKnownReleaseDate": "2026-01-18 19:37:46",
+    "LastChecked": "2026-01-23T10:29:03.052913Z"
+  },
+  "handbookbookmarkbutton": {
+    "ModId": "handbookbookmarkbutton",
+    "ModName": "Survival handbook bookmarks",
+    "LastKnownVersion": "0.1.2",
+    "LastKnownReleaseId": 22227,
+    "LastKnownReleaseDate": "2025-07-26 09:46:25",
+    "LastChecked": "2026-01-23T10:30:43.4406088Z"
+  },
+  "humans": {
+    "ModId": "humans",
+    "ModName": "Humans",
+    "LastKnownVersion": "0.3.8",
+    "LastKnownReleaseId": 32649,
+    "LastKnownReleaseDate": "2026-01-15 22:02:57",
+    "LastChecked": "2026-01-21T00:05:59.3344503Z"
+  },
+  "jopainting": {
+    "ModId": "jopainting",
+    "ModName": "Joy of Painting",
+    "LastKnownVersion": "1.5.0",
+    "LastKnownReleaseId": 25844,
+    "LastKnownReleaseDate": "2025-09-24 10:57:55",
+    "LastChecked": "2026-01-23T10:31:03.0281673Z"
+  },
+  "cobaltkcp": {
+    "ModId": "cobaltkcp",
+    "ModName": "Kobold Class Patch for Kobold Player Redux",
+    "LastKnownVersion": "1.1.0",
+    "LastKnownReleaseId": 26197,
+    "LastKnownReleaseDate": "2025-09-29 06:58:03",
+    "LastChecked": "2026-01-21T00:07:39.6442491Z"
+  },
+  "lupinerace": {
+    "ModId": "lupinerace",
+    "ModName": "Lupines",
+    "LastKnownVersion": "0.1.5",
+    "LastKnownReleaseId": 31638,
+    "LastKnownReleaseDate": "2025-12-30 19:23:38",
+    "LastChecked": "2026-01-23T10:33:02.5186445Z"
+  },
+  "footsteps": {
+    "ModId": "footsteps",
+    "ModName": "Salty´s Footsteps",
+    "LastKnownVersion": "1.0.2",
+    "LastKnownReleaseId": 23877,
+    "LastKnownReleaseDate": "2025-08-30 03:30:39",
+    "LastChecked": "2026-01-23T09:39:58.6457838Z"
+  },
+  "mashtubs": {
+    "ModId": "mashtubs",
+    "ModName": "Mash Tubs",
+    "LastKnownVersion": "1.0.1",
+    "LastKnownReleaseId": 30990,
+    "LastKnownReleaseDate": "2025-12-18 16:57:00",
+    "LastChecked": "2026-01-23T10:36:22.7531564Z"
+  },
+  "mngeology": {
+    "ModId": "mngeology",
+    "ModName": "Material Needs: Geology",
+    "LastKnownVersion": "1.0.5",
+    "LastKnownReleaseId": 32408,
+    "LastKnownReleaseDate": "2026-01-11 20:05:01",
+    "LastChecked": "2026-01-23T10:36:22.8919696Z"
+  },
+  "medievalexpansionpatch": {
+    "ModId": "medievalexpansionpatch",
+    "ModName": "Medieval expansion patch ",
+    "LastKnownVersion": "1.3.4",
+    "LastKnownReleaseId": 27812,
+    "LastKnownReleaseDate": "2025-10-21 04:16:26",
+    "LastChecked": "2026-01-23T10:38:03.1343611Z"
+  },
+  "postsandbeams": {
+    "ModId": "postsandbeams",
+    "ModName": "Posts and Beams",
+    "LastKnownVersion": "1.5.0",
+    "LastKnownReleaseId": 30880,
+    "LastKnownReleaseDate": "2025-12-16 03:44:30",
+    "LastChecked": "2026-01-23T10:43:03.3797516Z"
+  },
+  "racialequality": {
+    "ModId": "racialequality",
+    "ModName": "Racial Equality (Visual)",
+    "LastKnownVersion": "0.1.26",
+    "LastKnownReleaseId": 30952,
+    "LastKnownReleaseDate": "2025-12-17 15:55:23",
+    "LastChecked": "2026-01-23T10:44:43.6649192Z"
+  },
+  "realistictemperatures": {
+    "ModId": "realistictemperatures",
+    "ModName": "RealisticTemperatures",
+    "LastKnownVersion": "0.1.5",
+    "LastKnownReleaseId": 32814,
+    "LastKnownReleaseDate": "2026-01-18 18:11:24",
+    "LastChecked": "2026-01-23T10:44:43.7367716Z"
+  },
+  "riverfish": {
+    "ModId": "riverfish",
+    "ModName": "River Fish",
+    "LastKnownVersion": "1.0.3",
+    "LastKnownReleaseId": 33011,
+    "LastKnownReleaseDate": "2026-01-21 23:50:12",
+    "LastChecked": "2026-01-23T10:46:23.9738853Z"
+  },
+  "pipeleaf": {
+    "ModId": "pipeleaf",
+    "ModName": "Pipeleaf",
+    "LastKnownVersion": "2.5.1",
+    "LastKnownReleaseId": 32349,
+    "LastKnownReleaseDate": "2026-01-10 22:15:40",
+    "LastChecked": "2026-01-23T09:52:02.7198943Z"
+  },
+  "rubberbandaid": {
+    "ModId": "rubberbandaid",
+    "ModName": "Rubberbandaid",
+    "LastKnownVersion": "1.0.1",
+    "LastKnownReleaseId": 30660,
+    "LastKnownReleaseDate": "2025-12-12 06:42:20",
+    "LastChecked": "2026-01-23T10:46:43.5625535Z"
+  },
+  "russianlocalizationpatch": {
+    "ModId": "russianlocalizationpatch",
+    "ModName": "Russian Localization Patch",
+    "LastKnownVersion": "1.1.4",
+    "LastKnownReleaseId": 24750,
+    "LastKnownReleaseDate": "2025-09-09 19:05:22",
+    "LastChecked": "2026-01-23T10:46:43.6404871Z"
+  },
+  "scaffolding": {
+    "ModId": "scaffolding",
+    "ModName": "Scaffolding",
+    "LastKnownVersion": "1.2.5",
+    "LastKnownReleaseId": 27816,
+    "LastKnownReleaseDate": "2025-10-21 08:39:06",
+    "LastChecked": "2026-01-23T10:48:23.880709Z"
+  },
+  "spinningwheel": {
+    "ModId": "spinningwheel",
+    "ModName": "Immersive Fibercraft",
+    "LastKnownVersion": "1.1.6",
+    "LastKnownReleaseId": 32954,
+    "LastKnownReleaseDate": "2026-01-20 23:11:26",
+    "LastChecked": "2026-01-21T00:31:02.2957254Z"
+  },
+  "th3dungeon": {
+    "ModId": "th3dungeon",
+    "ModName": "Ancient Dungeons (Th3Dungeon)",
+    "LastKnownVersion": "0.4.5",
+    "LastKnownReleaseId": 30842,
+    "LastKnownReleaseDate": "2025-12-15 12:56:32",
+    "LastChecked": "2026-01-23T10:55:04.4699897Z"
+  },
+  "trailmodupdated": {
+    "ModId": "trailmodupdated",
+    "ModName": "Trail Mod Updated",
+    "LastKnownVersion": "1.3.6",
+    "LastKnownReleaseId": 31938,
+    "LastKnownReleaseDate": "2026-01-04 00:53:15",
+    "LastChecked": "2026-01-23T10:56:44.7598369Z"
+  },
+  "vigor": {
+    "ModId": "vigor",
+    "ModName": "Vigor (Alpha)",
+    "LastKnownVersion": "0.5.0",
+    "LastKnownReleaseId": 23474,
+    "LastKnownReleaseDate": "2025-08-26 07:01:05",
+    "LastChecked": "2026-01-23T10:58:24.9999422Z"
+  },
+  "vsroofing": {
+    "ModId": "vsroofing",
+    "ModName": "VS Roofing Mod (Successor to OneRoof)",
+    "LastKnownVersion": "1.2.1",
+    "LastKnownReleaseId": 32968,
+    "LastKnownReleaseDate": "2026-01-21 08:15:14",
+    "LastChecked": "2026-01-23T11:00:05.2850884Z"
+  },
+  "waterfall": {
+    "ModId": "waterfall",
+    "ModName": "Waterfall",
+    "LastKnownVersion": "1.0.0",
+    "LastKnownReleaseId": 18795,
+    "LastKnownReleaseDate": "2025-04-10 11:21:56",
+    "LastChecked": "2026-01-20T23:39:20.7624089Z"
+  },
+  "cats": {
+    "ModId": "cats",
+    "ModName": "Cats",
+    "LastKnownVersion": "4.0.1",
+    "LastKnownReleaseId": 30255,
+    "LastKnownReleaseDate": "2025-12-03 19:19:13",
+    "LastChecked": "2026-01-23T11:03:25.6300852Z"
+  },
+  "crimzonskoboldtraits": {
+    "ModId": "crimzonskoboldtraits",
+    "ModName": "Crimzon's Kobold Tweaks",
+    "LastKnownVersion": "0.1.4",
+    "LastKnownReleaseId": 31944,
+    "LastKnownReleaseDate": "2026-01-04 02:42:26",
+    "LastChecked": "2026-01-23T11:03:25.7136235Z"
+  },
+  "foxtaming": {
+    "ModId": "foxtaming",
+    "ModName": "Fox Taming",
+    "LastKnownVersion": "1.7.3",
+    "LastKnownReleaseId": 31459,
+    "LastKnownReleaseDate": "2025-12-28 17:33:50",
+    "LastChecked": "2026-01-23T11:08:25.9502995Z"
+  },
+  "mapper": {
+    "ModId": "mapper",
+    "ModName": "Mapper",
+    "LastKnownVersion": "0.3.0",
+    "LastKnownReleaseId": 32948,
+    "LastKnownReleaseDate": "2026-01-20 21:29:41",
+    "LastChecked": "2026-01-20T23:46:01.4587841Z"
+  },
+  "morearrows": {
+    "ModId": "morearrows",
+    "ModName": "More Arrows",
+    "LastKnownVersion": "1.1.2",
+    "LastKnownReleaseId": 28339,
+    "LastKnownReleaseDate": "2025-10-29 11:38:12",
+    "LastChecked": "2026-01-23T11:08:26.0219231Z"
+  },
+  "playercorpse": {
+    "ModId": "playercorpse",
+    "ModName": "Player Corpse",
+    "LastKnownVersion": "1.12.0",
+    "LastKnownReleaseId": 25029,
+    "LastKnownReleaseDate": "2025-09-13 03:00:07",
+    "LastChecked": "2026-01-20T23:46:21.1018157Z"
+  },
+  "racialability": {
+    "ModId": "racialability",
+    "ModName": "Racial Ability (content)",
+    "LastKnownVersion": "0.1.281",
+    "LastKnownReleaseId": 31743,
+    "LastKnownReleaseDate": "2026-01-01 13:16:52",
+    "LastChecked": "2026-01-23T11:11:46.2523137Z"
+  },
+  "realsmokeforchiseltools": {
+    "ModId": "realsmokeforchiseltools",
+    "ModName": "Real Smoke & QP's Chisel Tools",
+    "LastKnownVersion": "1.1.1",
+    "LastKnownReleaseId": 25266,
+    "LastKnownReleaseDate": "2025-09-16 06:31:38",
+    "LastChecked": "2026-01-23T11:11:46.3256139Z"
+  },
+  "tameablelocusts": {
+    "ModId": "tameablelocusts",
+    "ModName": "Locust Taming",
+    "LastKnownVersion": "1.0.3",
+    "LastKnownReleaseId": 26150,
+    "LastKnownReleaseDate": "2025-09-28 15:53:27",
+    "LastChecked": "2026-01-23T11:15:06.5631313Z"
+  },
+  "veep": {
+    "ModId": "veep",
+    "ModName": "Vintage Engineering <-> Electrical Progressive",
+    "LastKnownVersion": "2.3.1",
+    "LastKnownReleaseId": 33049,
+    "LastKnownReleaseDate": "2026-01-22 14:49:59",
+    "LastChecked": "2026-01-23T11:23:26.8801079Z"
+  },
+  "ladder": {
+    "ModId": "ladder",
+    "ModName": "Fruit Tree Ladder",
+    "LastKnownVersion": "1.0.2",
+    "LastKnownReleaseId": 13659,
+    "LastKnownReleaseDate": "2024-12-14 15:57:04",
+    "LastChecked": "2026-01-20T21:09:19.4044502Z"
+  },
+  "immersiveorecrush": {
+    "ModId": "immersiveorecrush",
+    "ModName": "Salty´s Manual: Ore Crush",
+    "LastKnownVersion": "2.2.4",
+    "LastKnownReleaseId": 23848,
+    "LastKnownReleaseDate": "2025-08-30 02:12:19",
+    "LastChecked": "2026-01-23T09:43:41.3775284Z"
+  },
+  "electricalprogressiveequipment": {
+    "ModId": "electricalprogressiveequipment",
+    "ModName": "Electrical Progressive: Equipment",
+    "LastKnownVersion": "2.5.1",
+    "LastKnownReleaseId": 32083,
+    "LastKnownReleaseDate": "2026-01-06 14:07:16",
+    "LastChecked": "2026-01-23T11:25:07.2075894Z"
+  },
+  "manualquenching": {
+    "ModId": "manualquenching",
+    "ModName": "Salty´s Manual: Quenching",
+    "LastKnownVersion": "1.0.10",
+    "LastKnownReleaseId": 29960,
+    "LastKnownReleaseDate": "2025-11-27 13:47:13",
+    "LastChecked": "2026-01-20T22:21:36.600224Z"
+  },
+  "canoemodcircuitspatch": {
+    "ModId": "canoemodcircuitspatch",
+    "ModName": "Canoe Mod: Circuit's Patch",
+    "LastKnownVersion": "2.0.0",
+    "LastKnownReleaseId": 25472,
+    "LastKnownReleaseDate": "2025-09-19 02:28:07",
+    "LastChecked": "2026-01-23T09:29:56.8609759Z"
+  },
+  "cavesymphony": {
+    "ModId": "cavesymphony",
+    "ModName": "Salty´s Cave Symphony",
+    "LastKnownVersion": "1.2.1",
+    "LastKnownReleaseId": 27716,
+    "LastKnownReleaseDate": "2025-10-19 23:14:12",
+    "LastChecked": "2026-01-23T09:31:37.3082457Z"
+  },
+  "figurines": {
+    "ModId": "figurines",
+    "ModName": "Figurines",
+    "LastKnownVersion": "0.2.5",
+    "LastKnownReleaseId": 31991,
+    "LastKnownReleaseDate": "2026-01-04 20:34:47",
+    "LastChecked": "2026-01-23T09:38:18.4259499Z"
+  },
+  "geoaddons": {
+    "ModId": "geoaddons",
+    "ModName": "Geology Additions ",
+    "LastKnownVersion": "1.4.6",
+    "LastKnownReleaseId": 32545,
+    "LastKnownReleaseDate": "2026-01-14 03:56:16",
+    "LastChecked": "2026-01-23T09:40:20.80043Z"
+  },
+  "immersivemaps": {
+    "ModId": "immersivemaps",
+    "ModName": "Immersive Maps",
+    "LastKnownVersion": "1.1.1",
+    "LastKnownReleaseId": 32999,
+    "LastKnownReleaseDate": "2026-01-21 20:55:18",
+    "LastChecked": "2026-01-23T09:42:01.088242Z"
+  },
+  "soundofconfession": {
+    "ModId": "soundofconfession",
+    "ModName": "Sound Of Confession",
+    "LastKnownVersion": "1.0.8",
+    "LastKnownReleaseId": 29381,
+    "LastKnownReleaseDate": "2025-11-17 09:24:18",
+    "LastChecked": "2026-01-23T09:57:22.5131746Z"
+  },
+  "terratag": {
+    "ModId": "terratag",
+    "ModName": "Salty´s TerraTag",
+    "LastKnownVersion": "0.2.0",
+    "LastKnownReleaseId": 33062,
+    "LastKnownReleaseDate": "2026-01-22 18:56:27",
+    "LastChecked": "2026-01-23T10:00:43.2063034Z"
+  },
+  "functionalanchor": {
+    "ModId": "functionalanchor",
+    "ModName": "functionalanchor",
+    "LastKnownVersion": "3.1.8",
+    "LastKnownReleaseId": 32973,
+    "LastKnownReleaseDate": "2026-01-21 10:02:15",
+    "LastChecked": "2026-01-23T10:30:43.3633732Z"
+  },
+  "infinitumpickupmod": {
+    "ModId": "infinitumpickupmod",
+    "ModName": "Infinitum Pickup HUD",
+    "LastKnownVersion": "1.2.6",
+    "LastKnownReleaseId": 27348,
+    "LastKnownReleaseDate": "2025-10-14 18:52:46",
+    "LastChecked": "2026-01-23T10:31:02.9573158Z"
+  },
+  "rivers": {
+    "ModId": "rivers",
+    "ModName": "Rivers",
+    "LastKnownVersion": "4.7.5",
+    "LastKnownReleaseId": 32787,
+    "LastKnownReleaseDate": "2026-01-18 05:45:27",
+    "LastChecked": "2026-01-23T10:46:24.0539466Z"
+  },
+  "cookie12000stickbeam": {
+    "ModId": "cookie12000stickbeam",
+    "ModName": "Support Beam from Sticks",
+    "LastKnownVersion": "1.2.2",
+    "LastKnownReleaseId": 23544,
+    "LastKnownReleaseDate": "2025-08-26 18:46:57",
+    "LastChecked": "2026-01-23T10:51:44.1509107Z"
+  },
+  "vsinstruments_quackpack": {
+    "ModId": "vsinstruments_quackpack",
+    "ModName": "Instruments QuackPack",
+    "LastKnownVersion": "1.0.2",
+    "LastKnownReleaseId": 16720,
+    "LastKnownReleaseDate": "2025-02-24 13:38:36",
+    "LastChecked": "2026-01-23T11:15:06.6379665Z"
+  }
+}

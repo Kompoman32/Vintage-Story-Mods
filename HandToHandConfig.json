@@ -1,0 +1,15 @@
+{
+  "AllowGiveWithoutReceiverHoldingComment": "If true, allows giving items without the receiver holding R.",
+  "AllowGiveWithoutReceiverHolding": true,
+  "ShowLogsInChatComment": "If false, no log or notification messages will be shown in chat.",
+  "ShowLogsInChat": true,
+  "DetailedLogOptionsComment": "These options only apply if ShowLogsInChat is true. Each option toggles a specific log message.",
+  "ShowPairCooldownActive": false,
+  "ShowCooldownActive": false,
+  "ShowTargetNotFound": false,
+  "ShowSenderNotHoldingR": false,
+  "ShowTargetNotHoldingR": false,
+  "ShowTransferSuccessReceived": true,
+  "ShowNoSpace": true,
+  "ShowNoTargetMessage": false
+}

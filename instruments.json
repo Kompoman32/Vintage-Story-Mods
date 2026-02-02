@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "playerVolume": 0.7,
+  "blockVolume": 1.0,
+  "abcBufferSize": 64,
+  "abcLocalLocation": "D:\\Games\\Vintagestory\\abc",
+  "abcServerLocation": "D:\\Games\\Vintagestory\\abc_server"
+}

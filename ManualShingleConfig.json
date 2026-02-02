@@ -1,0 +1,14 @@
+{
+  "CreationIntervalSecondsComment": "Seconds between each knead batch.",
+  "CreationIntervalSeconds": 3,
+  "ShinglesPerKneadComment": "How many shingles to produce per knead.",
+  "ShinglesPerKnead": 2,
+  "BowlsPerKneadComment": "How many bowls to produce if both hands have clay.",
+  "BowlsPerKnead": 1,
+  "ClaysPerShingleComment": "How many clay lumps are used from the main hand for each shingle knead.",
+  "ClaysPerShingle": 1,
+  "ClaysPerBowlComment": "How many clay lumps are used from EACH HAND for each bowl knead.",
+  "ClaysPerBowl": 1,
+  "RequireTableComment": "If true, must look at a table to start kneading.",
+  "RequireTable": false
+}

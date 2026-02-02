@@ -1,0 +1,8 @@
+{
+  "OilGyser_GenSpout": true,
+  "OilGyser_GenPool": true,
+  "OilGyser_GenBubble": true,
+  "OilGyser_GenOilDeposit": true,
+  "DoPowerTick": true,
+  "DoPipeTick": true
+}

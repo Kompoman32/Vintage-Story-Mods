@@ -1,0 +1,6 @@
+{
+  "NetworkPPS_LV": 500,
+  "NetworkPPS_MV": 4000,
+  "NetworkPPS_HV": 200000,
+  "NetworkPPS_EV": 18446744073709551615
+}
